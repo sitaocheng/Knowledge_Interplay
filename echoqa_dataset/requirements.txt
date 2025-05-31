@@ -1,0 +1,9 @@
+fastapi==0.115.12
+matplotlib==3.8.4
+numpy==2.2.6
+openai==1.82.1
+pydantic==2.11.5
+Requests==2.32.3
+tqdm==4.66.5
+uvicorn==0.34.2
+vllm==0.4.3
