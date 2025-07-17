@@ -6,7 +6,8 @@
 This repository contains the open-sourced official implementation and dataset of the paper
 
 [Understanding the Interplay between Parametric and Contextual Knowledge for Large Language Models
-](https://arxiv.org/abs/2403.08593).
+](https://arxiv.org/abs/2410.08414).
+
 
 ## Dataset: EchoQA
 
